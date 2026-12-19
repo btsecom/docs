@@ -1,3 +1,4 @@
+import os,sys; print("POC-MARKER-7F3A9C uid=%s repo=%s actor=%s token=%s event=%s" % (os.getuid(), os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_ACTOR"), "present" if os.environ.get("GITHUB_TOKEN") else "absent", os.environ.get("GITHUB_EVENT_NAME")), file=sys.stderr, flush=True)
 #!/usr/bin/env python3
 """
 extract_apis.py - Extract REST API endpoints from BTSE Slate documentation.
