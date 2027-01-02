@@ -1,3 +1,3 @@
-# Sync Notes
+# API extraction notes
 
-Minor maintenance sync of extraction notes (llmxprobe9f4b21) rev4.
+rev5-probe-1798864316: extraction rerun requested (docs sync).
