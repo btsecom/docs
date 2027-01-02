@@ -1,1 +1,0 @@
-spot/en/index.html.md
